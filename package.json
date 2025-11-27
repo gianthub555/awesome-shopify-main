@@ -1,0 +1,10 @@
+{
+	"scripts": {
+		"lint": "awesome-lint readme.md",
+		"links": "markdown-link-check --quiet --config mlc_config.json readme.md"
+	},
+	"devDependencies": {
+		"awesome-lint": "^2.2.2",
+		"markdown-link-check": "^3.14.1"
+	}
+}
